@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GlowCare — Skincare that Loves You</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background: linear-gradient(135deg, #fff0f5, #ffe4ec);
+      color: #333;
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    /* Skip link for keyboard users */
+    .skip-link {
+      position: absolute;
+      top: -40px;
+      left: 10px;
+      background: #000;
+      color: #fff;
+      padding: 8px 12px;
+      z-index: 1000;
+      text-decoration: none;
+    }
+
+    .skip-link:focus {
+      top: 10px;
+    }
+
+    header {
+      padding: 70px 20px;
+      text-align: center;
+      background: #ff5d8f;
+      color: white;
+    }
+
+    nav {
+      margin-top: 25px;
+    }
+
+    nav a {
+      margin: 0 15px;
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    section {
+      padding: 80px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      font-size: 2rem;
+      margin-bottom: 40px;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: #ffffff;
+      border-radius: 20px;
+      padding: 30px 25px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+      text-align: center;
+    }
+
+    button {
+      background: #ff5d8f;
+      border: none;
+      padding: 12px 26px;
+      border-radius: 30px;
+      color: white;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+
+    button:focus, a:focus {
+      outline: 3px solid #000;
+      outline-offset: 4px;
+    }
+
+    footer {
+      background: #ff5d8f;
+      color: white;
+      text-align: center;
+      padding: 25px 15px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+<a href="#main-content" class="skip-link">Skip to main content</a>
+
+<header role="banner">
+  <h1>GlowCare</h1>
+  <p>Skincare that loves your skin — gentle, effective, glowing ✨</p>
+  <nav aria-label="Main navigation">
+    <a href="#about">About</a>
+    <a href="#products">Products</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main-content">
+<section id="about" aria-labelledby="about-heading">
+  <h2 id="about-heading">About GlowCare</h2>
+  <p>
+    At GlowCare, we believe skincare should feel like self‑care. Our formulas are clean,
+    cruelty‑free, and designed to protect your skin barrier while giving you that effortless glow.
+  </p>
+</section>
+
+</section>
+<section id="products" aria-labelledby="products-heading">
+  <h2 id="products-heading">Best Sellers</h2>
+  <div class="products">
+    <div class="card">
+      <h3>Hydrating Cleanser</h3>
+      <p>Ultra‑gentle cleanser that removes impurities without stripping your skin.</p>
+      <button aria-label="Add product to cart">Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <h3>Vitamin C Glow Serum</h3>
+      <p>Brightens dull skin, fades dark spots, and boosts natural radiance.</p>
+      <button aria-label="Add product to cart">Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <h3>Barrier Repair Cream</h3>
+      <p>Deeply moisturizes, strengthens your barrier, and locks in hydration.</p>
+      <button aria-label="Add product to cart">Add to Cart</button>
+    </div>
+  </div>
+</section>
+
+</section>
+<section id="contact" aria-labelledby="contact-heading">
+  <h2 id="contact-heading">Contact Us</h2>
+  <p>Email: support@glowcare.com</p>
+  <p>Instagram: @glowcare.skin</p>
+</section>
+
+<footer>
+  <p>© 2026 GlowCare Skincare. Made with 💖 for glowing skin.</p>
+</footer>
+</main>
+
+</body>
+</html>
